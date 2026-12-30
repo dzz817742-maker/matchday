@@ -1,4 +1,4 @@
-// add img, pos, by, lic and page to a player to show a photo
+// photos load from Wikimedia Commons, credited on each card
 const PLAYERS=[
  {
   "id": "ronaldinho",
@@ -7,8 +7,11 @@ const PLAYERS=[
   "hit": "#ffc400",
   "why": "Played like it was a kickabout, on the biggest stages there are.",
   "steal": "Elastico. Push out with the outside of your foot, snap back with the inside. 20 slow, then 20 quick.",
-  "img": "",
-  "pos": "50% 20%"
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ac/Ronaldinho_Real_Madrid-Milan.jpg/960px-Ronaldinho_Real_Madrid-Milan.jpg",
+  "pos": "50% 25%",
+  "by": "Jan S0L0",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ronaldinho_Real_Madrid-Milan.jpg"
  },
  {
   "id": "okocha",
@@ -17,8 +20,11 @@ const PLAYERS=[
   "hit": "#4fd17c",
   "why": "So good they named him twice. Beat men for fun.",
   "steal": "Throw the stepover before he's set, then go the other way.",
-  "img": "",
-  "pos": "50% 20%"
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Match_legends_2017_CC_%281%29.jpg/960px-Match_legends_2017_CC_%281%29.jpg",
+  "pos": "50% 15%",
+  "by": "Кирилл Венедиктов",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Match_legends_2017_CC_%281%29.jpg"
  },
  {
   "id": "neymar",
@@ -27,8 +33,11 @@ const PLAYERS=[
   "hit": "#ffe14a",
   "why": "Invites the tackle, then he isn't there.",
   "steal": "Slow right down, wait, burst for 3 steps. The change of pace is what beats him.",
-  "img": "",
-  "pos": "50% 20%"
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Neymar_850_1705.jpg/1280px-20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Neymar_850_1705.jpg",
+  "pos": "50% 15%",
+  "by": "Granada",
+  "lic": "CC BY-SA 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:20180610_FIFA_Friendly_Match_Austria_vs._Brazil_Neymar_850_1705.jpg"
  },
  {
   "id": "riquelme",
@@ -37,8 +46,11 @@ const PLAYERS=[
   "hit": "#ffd21f",
   "why": "Never rushed. Put his foot on it and ran the whole game.",
   "steal": "Sole-roll away from pressure with your body in between. 2 minutes each foot.",
-  "img": "",
-  "pos": "50% 20%"
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Riquelme_boca_vs_espanyol_2011.jpg/1280px-Riquelme_boca_vs_espanyol_2011.jpg",
+  "pos": "50% 15%",
+  "by": "Xavier Rondón Medina",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Riquelme_boca_vs_espanyol_2011.jpg"
  },
  {
   "id": "r9",
@@ -47,18 +59,11 @@ const PLAYERS=[
   "hit": "#f2e205",
   "why": "Full speed, one stepover, round the keeper, gone.",
   "steal": "Run at a bottle, one stepover, go past it, finish first time. 10 each side.",
-  "img": "",
-  "pos": "50% 20%"
- },
- {
-  "id": "magico",
-  "name": "Mágico González",
-  "last": "Mágico",
-  "hit": "#ffb52e",
-  "why": "El Salvador's genius. Most people have never heard of him.",
-  "steal": "Walk through the elastico slowly, both feet, before you add speed.",
-  "img": "",
-  "pos": "50% 20%"
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/49/Ronaldo_Nazario_%22Fen%C3%B4meno%22_%285122564094%29.jpg/960px-Ronaldo_Nazario_%22Fen%C3%B4meno%22_%285122564094%29.jpg",
+  "pos": "50% 20%",
+  "by": "Alex Carvalho",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ronaldo_Nazario_%22Fen%C3%B4meno%22_%285122564094%29.jpg"
  },
  {
   "id": "cr7",
@@ -67,8 +72,11 @@ const PLAYERS=[
   "hit": "#ff5a4f",
   "why": "Attacks the box like every cross is his.",
   "steal": "Start behind your marker, check away, then sprint across the front post.",
-  "img": "",
-  "pos": "50% 20%"
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Ronaldo_in_2018.jpg/500px-Ronaldo_in_2018.jpg",
+  "pos": "50% 15%",
+  "by": "Антон Зайцев",
+  "lic": "CC BY-SA 3.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Ronaldo_in_2018.jpg"
  },
  {
   "id": "benarfa",
@@ -77,8 +85,11 @@ const PLAYERS=[
   "hit": "#e9e4da",
   "why": "Could pick it up deep and go past the whole team.",
   "steal": "Start at halfway, beat three bottles, finish. No stopping.",
-  "img": "",
-  "pos": "50% 20%"
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bb/Hatem_Ben_Arfa_%28cropped%29.jpg/1280px-Hatem_Ben_Arfa_%28cropped%29.jpg",
+  "pos": "50% 15%",
+  "by": "Antares.37",
+  "lic": "Public domain",
+  "page": "https://commons.wikimedia.org/wiki/File:Hatem_Ben_Arfa_%28cropped%29.jpg"
  },
  {
   "id": "messi",
@@ -87,8 +98,11 @@ const PLAYERS=[
   "hit": "#8fd0f5",
   "why": "A touch on every step, so he can go any time.",
   "steal": "Dribble with one small touch per step. Head up every third one.",
-  "img": "",
-  "pos": "50% 20%"
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Lionel-Messi-Argentina-2022-FIFA-World-Cup_sharpness.jpg/1280px-Lionel-Messi-Argentina-2022-FIFA-World-Cup_sharpness.jpg",
+  "pos": "50% 15%",
+  "by": "Hossein Zohrevand",
+  "lic": "CC BY 4.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Lionel-Messi-Argentina-2022-FIFA-World-Cup_sharpness.jpg"
  },
  {
   "id": "taarabt",
@@ -97,8 +111,11 @@ const PLAYERS=[
   "hit": "#7fb2ff",
   "why": "Tore up the Championship with QPR. Nutmegs everywhere.",
   "steal": "Two bottles, a ball and a half apart. Slip it through and run round.",
-  "img": "",
-  "pos": "50% 20%"
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Adel_Taarabt.jpg/1280px-Adel_Taarabt.jpg",
+  "pos": "50% 15%",
+  "by": "wonker",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Adel_Taarabt.jpg"
  },
  {
   "id": "henry",
@@ -107,8 +124,11 @@ const PLAYERS=[
   "hit": "#ff4b4b",
   "why": "Cut in from the left, open the body, far corner.",
   "steal": "Start wide left, cut in, pass it into the far corner. 5 sets of 6.",
-  "img": "",
-  "pos": "50% 20%"
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Thierry_Henry_Arsenal_return_2012.jpg/1280px-Thierry_Henry_Arsenal_return_2012.jpg",
+  "pos": "50% 20%",
+  "by": "wonker",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Thierry_Henry_Arsenal_return_2012.jpg"
  },
  {
   "id": "berbatov",
@@ -117,8 +137,11 @@ const PLAYERS=[
   "hit": "#ff6a5c",
   "why": "A first touch that made hard balls look lazy.",
   "steal": "Kick it high and kill it dead with one touch. 20 goes.",
-  "img": "",
-  "pos": "50% 20%"
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Dimitar_Berbatov_-_53689576017.jpg/1280px-Dimitar_Berbatov_-_53689576017.jpg",
+  "pos": "50% 15%",
+  "by": "Chin Yu Chu",
+  "lic": "CC BY-SA 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Dimitar_Berbatov_-_53689576017.jpg"
  },
  {
   "id": "letissier",
@@ -127,6 +150,19 @@ const PLAYERS=[
   "hit": "#ff6f61",
   "why": "Barely ran. Scored goals nobody else would even try.",
   "steal": "Flick it up and volley it from the edge of the box. 20 goes.",
+  "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6a/Matt_Le_Tissier.jpg/1280px-Matt_Le_Tissier.jpg",
+  "pos": "50% 15%",
+  "by": "vagueonthehow",
+  "lic": "CC BY 2.0",
+  "page": "https://commons.wikimedia.org/wiki/File:Matt_Le_Tissier.jpg"
+ },
+ {
+  "id": "magico",
+  "name": "Mágico González",
+  "last": "Mágico",
+  "hit": "#ffb52e",
+  "why": "El Salvador's genius. Most people have never heard of him.",
+  "steal": "Walk through the elastico slowly, both feet, before you add speed.",
   "img": "",
   "pos": "50% 20%"
  }

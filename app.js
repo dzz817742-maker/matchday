@@ -37,7 +37,7 @@ const monday=()=>{const n=new Date();n.setDate(n.getDate()-(n.getDay()+6)%7);ret
 // player of the day: photo and accent colour change daily
 const pod=()=>PLAYERS[Math.floor(Date.UTC(...(d=>[d.getFullYear(),d.getMonth(),d.getDate()])(new Date()))/864e5)%PLAYERS.length];
 let podNow='';
-const pic=(m,p)=>{const b=m.parentNode;b.dataset.n=p.last;b.classList.toggle('np',!p.img);if(p.img){m.src=p.img;m.style.objectPosition=p.pos}};
+const pic=(m,p)=>{const b=m.parentNode;b.dataset.n=p.last;b.classList.toggle('np',!p.img);if(p.img){m.onerror=()=>b.classList.add('np');m.src=p.img;m.style.objectPosition=p.pos}};
 function look(){const p=pod();if(podNow===p.id)return;podNow=p.id;document.documentElement.style.setProperty('--hit',p.hit);pic($('heroimg'),p);$('heroimg').alt=p.img?p.name:'';$('who').textContent=p.name}
 
 function draw(force){
@@ -144,6 +144,7 @@ $('goal').onchange=e=>saveSet({goal:e.target.value});$('why').onchange=e=>saveSe
 let bt;$('bgo').onclick=()=>{const b=$('breath'),x=b.firstChild;clearInterval(bt);let s=0;const f=()=>{if(s>=60){clearInterval(bt);b.classList.remove('in');x.textContent='You\'re good';$('bgo').textContent='Start 1 minute';return}const p=Math.floor(s/4)%3;x.textContent=['Breathe in','Hold','Breathe out'][p];b.classList.toggle('in',p<2);$('bgo').textContent=`${60-s}s left, tap to restart`;s++};f();bt=setInterval(f,1000)};
 const calm=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 $('reel').innerHTML=PLAYERS.map(p=>`<article id="p-${p.id}" class="${p.img?'':'np'}" data-n="${esc(p.last)}" style="--c:${p.hit}">${p.img?`<img src="${p.img}" alt="${esc(p.name)}" loading="lazy" style="object-position:${p.pos}">`:''}<div><h3 style="color:${p.hit}">${esc(p.name)}</h3><p>${esc(p.why)}</p><p><b>Steal this:</b> ${esc(p.steal)}</p>${p.img?`<a href="${esc(p.page)}" target="_blank" rel="noopener">Photo: ${esc(p.by)}, ${esc(p.lic)}</a>`:''}</div></article>`).join('');
+$('reel').addEventListener('error',e=>e.target.closest('article')?.classList.add('np'),true);
 $('dots').innerHTML=PLAYERS.map(()=>'<i></i>').join('');
 const at=()=>Math.round($('reel').scrollLeft/($('reel').clientWidth||1));
 const dots=()=>[...$('dots').children].forEach((d,i)=>d.className=i===at()?'on':'');
