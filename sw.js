@@ -1,4 +1,4 @@
-const C='matchday-2',CORE=['./','index.html','app.css','store.js','players.js','app.js','archivo.woff2','icon-180.png','manifest.webmanifest'];
+const C='matchday-3',CORE=['./','index.html','app.css','store.js','players.js','app.js','archivo.woff2','icon-180.png','manifest.webmanifest'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(C).then(c=>c.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!==C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 const save=(q,r)=>{if(r.ok){const x=r.clone();caches.open(C).then(c=>c.put(q,x))}return r};

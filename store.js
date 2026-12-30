@@ -12,3 +12,5 @@ const STORE=(()=>{
 })();
 navigator.storage?.persist?.().catch(()=>{});
 if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js').catch(()=>{});
+const fit=()=>{const r=document.documentElement.style;if(navigator.standalone&&innerHeight>innerWidth)r.setProperty('--h',Math.max(innerHeight,screen.height)+'px');else r.removeProperty('--h')};
+fit();addEventListener('resize',fit);

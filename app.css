@@ -146,3 +146,8 @@ nav .plus span{position:absolute;clip-path:inset(50%)}nav .plus svg{width:54px;h
 .steps{padding-left:22px;margin:0 0 18px;line-height:1.7}#result .link{display:block;margin-top:14px;text-align:center}
 #install{position:fixed;inset:0;z-index:20;background:var(--bg);padding:calc(48px + env(safe-area-inset-top)) 26px 30px;display:flex;flex-direction:column;justify-content:center;overflow:auto}#install[hidden]{display:none}#install img{border-radius:22px;margin-bottom:26px}#install h1{font-size:40px;line-height:1;color:var(--hit)}#install ol{font-size:18px;line-height:2;padding-left:24px;margin:22px 0}
 #toast{pointer-events:none;bottom:auto;top:calc(14px + env(safe-area-inset-top));z-index:30}
+/* iPhone home screen apps report a viewport that's short by the status bar, so size to the real screen */
+html{height:var(--h,100%)}body{position:relative;height:var(--h,100dvh)}#app{height:var(--h,100dvh)}
+#shade,.sheet,#install{position:absolute}.sheet,#s-checkin,#s-coach{max-height:calc(var(--h,100dvh)*.97 - env(safe-area-inset-top))}#s-checkin,#s-coach{height:calc(var(--h,100dvh)*.93)}
+.hero.np{height:calc(300px + env(safe-area-inset-top));min-height:0}.hero.np::before{top:calc(66px + env(safe-area-inset-top));font-size:96px;color:#37322f}
+.hero.np{height:calc(240px + env(safe-area-inset-top))}.hero.np::before{content:none}
