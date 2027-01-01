@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Plus One</title>
+<meta name="description" content="A two-person push-up challenge: one more every day, filmed, with forfeits.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d0c0c"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Plus One">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png"><link rel="stylesheet" href="app.css">
+</head><body>
+<main id="hello" hidden><img src="icon-192.png" alt=""><h1>Plus One</h1><p class="mute">One push-up today, two tomorrow, all the way to 365. Film it or face a forfeit.</p>
+ <div class="card cream" id="inst" hidden><h2>Put it on your home screen</h2><div class="step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 11H5v10h14V11h-2"/></svg><span>Tap Share in Safari</span></div><div class="step"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><path d="M12 8v8M8 12h8"/></svg><span>Tap Add to Home Screen</span></div><div class="step"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span>Open it from there and sign in</span></div><p class="mute">Notifications only work from the home screen version.</p></div>
+ <button class="go" id="andr" hidden>Install the app</button>
+ <form class="card" id="join"><input type="text" id="nick" maxlength="16" required autocomplete="off" aria-label="Your name" placeholder="Your name"><input type="text" id="code" maxlength="12" required autocomplete="off" autocapitalize="characters" aria-label="Crew code" placeholder="Crew code"><button class="go">I’m in</button><p class="mute">New phone? Use the same name as before.</p></form>
+ <button class="link" id="anyway" hidden>Use it in the browser instead</button></main>
+<main id="today" hidden>
+ <div class="top"><span id="date"></span><span class="mute" id="clock"></span></div>
+ <h1 class="count"><span id="num">1</span><span id="unit">push-up today</span></h1>
+ <p id="msg" class="mute" style="margin-bottom:14px" hidden></p>
+ <div id="pair" hidden></div>
+ <div class="card cream" id="chal" hidden><h2>Challenge day</h2><p id="chalt"></p></div>
+ <button class="card cream" id="owe" hidden style="width:100%;text-align:left"></button>
+ <div class="card" id="stats" hidden></div>
+ <div class="card cream" id="bell" hidden><h2>Turn on notifications</h2><p id="bellt">So you get told when your mate posts, and when you’re about to miss a day.</p><button id="bellb">Turn them on</button></div>
+ <div class="card" id="rem" hidden><h3>Remind me at</h3><p class="mute">You only get it if you haven’t posted. Two more warnings come at 9pm and 11pm.</p><div class="row"><input class="w" type="time" id="when" value="19:00" aria-label="Reminder time"><button id="save">Save</button></div></div>
+</main>
+<main id="reel" hidden tabindex="0" aria-label="Videos"></main>
+<main id="forfeits" hidden><h1>Forfeits</h1><div id="flist"></div>
+ <div class="card"><h2>What’s in the spin</h2><p class="mute">Add your own and it goes in for both of you.</p><form class="row" id="addf"><input class="w" type="text" id="mine" maxlength="140" autocomplete="off" aria-label="Your own forfeit" placeholder="Something worse"><button>Add</button></form><ul id="pool"></ul></div></main>
+<main id="year" hidden><h1>The year</h1><p class="mute" id="key" style="margin-bottom:16px"></p><div id="grid" role="img"></div><p class="mute" id="store" style="margin-top:16px;font-size:14px"></p></main>
+<nav aria-label="Sections" id="nav" hidden></nav>
+<input id="file" type="file" accept="video/*" hidden>
+<div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sh" hidden><div>
+ <h2 id="sh"></h2><p class="mute" id="sp"></p><video id="prev" muted playsinline loop hidden></video>
+ <input type="text" id="swap" maxlength="140" autocomplete="off" aria-label="New forfeit" placeholder="What do they have to do?" hidden>
+ <progress id="bar" max="1" value="0" hidden aria-label="Video progress"></progress>
+ <button class="go" id="sgo"></button><button id="sno">Cancel</button></div></div>
+<div id="say" role="status" hidden></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body></html>
